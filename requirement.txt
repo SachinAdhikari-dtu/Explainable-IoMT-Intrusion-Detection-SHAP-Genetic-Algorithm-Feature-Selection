@@ -1,0 +1,32 @@
+Core Data Processing
+
+numpy
+pandas
+scipy
+
+Machine Learning
+
+scikit-learn
+xgboost
+
+Explainable AI
+
+shap
+
+Genetic Algorithm
+
+deap
+
+Data Visualization
+
+matplotlib
+seaborn
+
+Jupyter Notebook
+
+jupyter
+notebook
+
+Excel/Data File Support
+
+openpyxl
