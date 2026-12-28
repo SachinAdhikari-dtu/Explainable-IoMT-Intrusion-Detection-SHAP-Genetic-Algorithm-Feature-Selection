@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-labelledby="iomt-hero-title iomt-hero-desc">
+  <title id="iomt-hero-title">Explainable IoMT Intrusion Detection</title>
+  <desc id="iomt-hero-desc">SHAP-Based Feature Selection and Genetic Algorithm Optimization framework achieving 99.87% SHAP-43 XGBoost and 99.84% GA-27 Random Forest accuracy on CICIDS2017.</desc>
+  <defs>
+    <linearGradient id="iomt-hero-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" class="bg-stop-1" />
+      <stop offset="50%" stop-color="#eff6ff" class="bg-stop-2" />
+      <stop offset="100%" stop-color="#ecfeff" class="bg-stop-3" />
+    </linearGradient>
+    <linearGradient id="iomt-hero-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <pattern id="iomt-hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(15,23,42,0.06)" stroke-width="1" class="grid-line" />
+    </pattern>
+    <filter id="iomt-hero-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <style>
+      .title { font: 800 42px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+      .sub { font: 500 18px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #334155; }
+      .kicker { font: 700 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #0891b2; letter-spacing: 2px; }
+      .pill-bg { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+      .pill-txt { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #0f172a; }
+      .scan { animation: iomt-hero-scan 5.5s ease-in-out infinite; }
+      .pulse { animation: iomt-hero-pulse 2.6s ease-in-out infinite; transform-origin: 1030px 152px; }
+      .dash { stroke-dasharray: 8 6; animation: iomt-hero-flow 1.8s linear infinite; }
+      @keyframes iomt-hero-scan { 0%,100% { transform: translateY(0px); opacity: 0.25; } 50% { transform: translateY(270px); opacity: 0.65; } }
+      @keyframes iomt-hero-pulse { 0%,100% { transform: scale(1); opacity: 0.85; } 50% { transform: scale(1.07); opacity: 1; } }
+      @keyframes iomt-hero-flow { to { stroke-dashoffset: -28; } }
+      @media (prefers-color-scheme: dark) {
+        .bg-stop-1 { stop-color: #090d16; }
+        .bg-stop-2 { stop-color: #0f172a; }
+        .bg-stop-3 { stop-color: #082f49; }
+        .grid-line { stroke: rgba(148,163,184,0.10); }
+        .title { fill: #f8fafc; }
+        .sub { fill: #94a3b8; }
+        .kicker { fill: #22d3ee; }
+        .pill-bg { fill: rgba(15,23,42,0.85); stroke: #334155; }
+        .pill-txt { fill: #e2e8f0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .scan, .pulse, .dash { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#iomt-hero-bg)" />
+  <rect width="1200" height="300" rx="16" fill="url(#iomt-hero-grid)" />
+  <rect x="0" y="0" width="1200" height="5" fill="url(#iomt-hero-accent)" />
+  <line x1="20" y1="15" x2="1180" y2="15" stroke="url(#iomt-hero-accent)" stroke-width="1.5" class="scan" />
+
+  <text x="64" y="82" class="kicker">DELHI TECHNOLOGICAL UNIVERSITY · XAI-IDS FRAMEWORK</text>
+  <text x="64" y="138" class="title">Explainable IoMT</text>
+  <text x="64" y="184" class="title" fill="url(#iomt-hero-accent)">Intrusion Detection</text>
+  <text x="64" y="220" class="sub">SHAP TreeExplainer  +  Genetic Algorithm (GA-27)</text>
+
+  <g transform="translate(64,242)">
+    <rect width="152" height="28" rx="14" class="pill-bg" />
+    <circle cx="15" cy="14" r="4" fill="#10b981" />
+    <text x="27" y="18" class="pill-txt">99.86% GA-XGB</text>
+    <rect x="164" width="144" height="28" rx="14" class="pill-bg" />
+    <circle cx="179" cy="14" r="4" fill="#06b6d4" />
+    <text x="191" y="18" class="pill-txt">−65.4% Feats</text>
+    <rect x="320" width="146" height="28" rx="14" class="pill-bg" />
+    <circle cx="335" cy="14" r="4" fill="#f59e0b" />
+    <text x="347" y="18" class="pill-txt">1.46× Speedup</text>
+    <rect x="478" width="166" height="28" rx="14" class="pill-bg" />
+    <circle cx="493" cy="14" r="4" fill="#6366f1" />
+    <text x="505" y="18" class="pill-txt">2.50M Flows · 15c</text>
+  </g>
+
+  <g class="pulse" filter="url(#iomt-hero-glow)">
+    <path d="M1030 62 L1098 92 V154 C1098 198 1068 228 1030 242 C992 228 962 198 962 154 V92 Z" fill="none" stroke="url(#iomt-hero-accent)" stroke-width="3.5" />
+    <path d="M1030 82 L1080 105 V152 C1080 185 1058 208 1030 220 C1002 208 980 185 980 152 V105 Z" fill="rgba(6,182,212,0.10)" stroke="#06b6d4" stroke-width="1.2" class="dash" />
+    <polyline points="990,152 1006,152 1016,126 1028,178 1040,136 1050,152 1070,152" fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <circle cx="945" cy="152" r="4" fill="#06b6d4">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1115" cy="152" r="4" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <path id="iomt-hero-orb" d="M 945 152 A 85 85 0 1 1 1115 152 A 85 85 0 1 1 945 152" fill="none" stroke="rgba(99,102,241,0.22)" stroke-width="1" stroke-dasharray="4 6" />
+  <circle r="4.5" fill="#6366f1">
+    <animateMotion dur="6s" repeatCount="indefinite"><mpath href="#iomt-hero-orb" /></animateMotion>
+  </circle>
+</svg>

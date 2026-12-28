@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="100%" role="img" aria-labelledby="iomt-pipe-t">
+  <title id="iomt-pipe-t">Dual-Branch SHAP-43 and GA-27 Intrusion Detection Pipeline</title>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .card-hi { fill: #ecfeff; stroke: #06b6d4; stroke-width: 2; }
+      .h { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #0f172a; text-anchor: middle; }
+      .s { font: 500 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #475569; text-anchor: middle; }
+      .edge { fill: none; stroke: #64748b; stroke-width: 2; stroke-dasharray: 6 5; animation: iomt-pipe-dash 1.4s linear infinite; }
+      .edge-ga { stroke: #10b981; }
+      .edge-sh { stroke: #6366f1; }
+      @keyframes iomt-pipe-dash { to { stroke-dashoffset: -22; } }
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #0d1117; }
+        .card { fill: #161b22; stroke: #30363d; }
+        .card-hi { fill: #082f49; stroke: #22d3ee; }
+        .h { fill: #f1f5f9; }
+        .s { fill: #94a3b8; }
+        .edge { stroke: #64748b; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .edge { animation: none !important; }
+      }
+    </style>
+    <path id="iomt-pipe-p1" d="M 162 135 L 210 135" />
+    <path id="iomt-pipe-p2" d="M 355 135 C 385 135, 380 72, 415 72" />
+    <path id="iomt-pipe-p3" d="M 355 135 C 385 135, 380 198, 415 198" />
+    <path id="iomt-pipe-p4" d="M 595 72 C 625 72, 620 135, 652 135" />
+    <path id="iomt-pipe-p5" d="M 595 198 C 625 198, 620 135, 652 135" />
+    <path id="iomt-pipe-p6" d="M 790 135 L 820 135" />
+  </defs>
+  <rect width="920" height="270" rx="14" class="bg" />
+  <text x="28" y="30" style="font:700 12px ui-monospace,monospace;fill:#06b6d4;letter-spacing:1.5px;">PARALLEL FEATURE OPTIMIZATION ARCHITECTURE (M = 63)</text>
+
+  <use href="#iomt-pipe-p1" class="edge" />
+  <use href="#iomt-pipe-p2" class="edge edge-sh" />
+  <use href="#iomt-pipe-p3" class="edge edge-ga" />
+  <use href="#iomt-pipe-p4" class="edge edge-sh" />
+  <use href="#iomt-pipe-p5" class="edge edge-ga" />
+  <use href="#iomt-pipe-p6" class="edge" />
+
+  <rect x="20" y="96" width="142" height="78" rx="10" class="card" />
+  <text x="91" y="124" class="h">CICIDS2017</text>
+  <text x="91" y="143" class="s">8 CSVs · 2,830,743</text>
+  <text x="91" y="159" class="s">78 raw features</text>
+
+  <rect x="210" y="96" width="145" height="78" rx="10" class="card" />
+  <text x="282" y="124" class="h">Clean &amp; Split</text>
+  <text x="282" y="143" class="s">2,498,185 × 63f</text>
+  <text x="282" y="159" class="s">70/30 Stratified</text>
+
+  <rect x="415" y="36" width="180" height="72" rx="10" class="card" />
+  <text x="505" y="62" class="h" fill="#6366f1">SHAP TreeExplainer</text>
+  <text x="505" y="80" class="s">V_min = 12% of max</text>
+  <text x="505" y="96" class="s">43 / 63 features</text>
+
+  <rect x="415" y="162" width="180" height="72" rx="10" class="card-hi" />
+  <text x="505" y="188" class="h">Genetic Algorithm</text>
+  <text x="505" y="206" class="s">Pop 20 · Gen 15 · λ=0.02</text>
+  <text x="505" y="222" class="s">27 / 63 · Fit 0.9740</text>
+
+  <rect x="652" y="88" width="138" height="94" rx="10" class="card" />
+  <text x="721" y="114" class="h">4 Classifiers</text>
+  <text x="721" y="133" class="s">XGB · 99.86–87%</text>
+  <text x="721" y="149" class="s">RF · 99.82–84%</text>
+  <text x="721" y="165" class="s">DT · SVM (50K)</text>
+
+  <rect x="820" y="96" width="84" height="78" rx="10" class="card" />
+  <text x="862" y="125" class="h">XAI</text>
+  <text x="862" y="143" class="s">CM · ROC</text>
+  <text x="862" y="159" class="s">Waterfall</text>
+
+  <circle r="4" fill="#06b6d4"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#iomt-pipe-p1" /></animateMotion></circle>
+  <circle r="4" fill="#6366f1"><animateMotion dur="1.9s" repeatCount="indefinite"><mpath href="#iomt-pipe-p2" /></animateMotion></circle>
+  <circle r="4.5" fill="#10b981"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#iomt-pipe-p3" /></animateMotion></circle>
+  <circle r="4" fill="#6366f1"><animateMotion dur="1.9s" begin="0.5s" repeatCount="indefinite"><mpath href="#iomt-pipe-p4" /></animateMotion></circle>
+  <circle r="4.5" fill="#10b981"><animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite"><mpath href="#iomt-pipe-p5" /></animateMotion></circle>
+  <circle r="4" fill="#f59e0b"><animateMotion dur="1.1s" repeatCount="indefinite"><mpath href="#iomt-pipe-p6" /></animateMotion></circle>
+</svg>

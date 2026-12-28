@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="100%" role="img" aria-labelledby="iomt-bench-t">
+  <title id="iomt-bench-t">Training Time Speedup and Feature Compression Funnel</title>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1; }
+      .ttl { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #0f172a; }
+      .lbl { font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #334155; }
+      .val { font: 700 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #0f172a; }
+      .grow { transform-origin: left center; transform-box: fill-box; animation: iomt-bar-grow 1.2s ease-out both; }
+      @keyframes iomt-bar-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #0d1117; }
+        .panel { fill: #161b22; stroke: #30363d; }
+        .ttl { fill: #f1f5f9; }
+        .lbl, .val { fill: #cbd5e1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .grow { animation: none !important; }
+      }
+    </style>
+  </defs>
+  <rect width="860" height="320" rx="14" class="bg" />
+
+  <rect x="20" y="20" width="400" height="280" rx="12" class="panel" />
+  <text x="40" y="50" class="ttl">Training Time (s) — SHAP-43 vs GA-27</text>
+  <text x="40" y="70" class="lbl" style="fill:#10b981;">Total timed (XGB+DT+SVM): 347.26s → 237.13s (−31.7%)</text>
+
+  <text x="40" y="108" class="lbl">XGBoost (99.87% → 99.86%)</text>
+  <rect x="40" y="116" width="247.3" height="14" rx="4" fill="#6366f1" class="grow" />
+  <text x="294" y="127" class="val">164.85s</text>
+  <rect x="40" y="134" width="200.5" height="14" rx="4" fill="#10b981" class="grow" />
+  <text x="247" y="145" class="val">133.64s (−18.9%)</text>
+
+  <text x="40" y="176" class="lbl">SVM 50K (81.55% → 84.75%)</text>
+  <rect x="40" y="184" width="161.6" height="14" rx="4" fill="#6366f1" class="grow" />
+  <text x="208" y="195" class="val">107.70s</text>
+  <rect x="40" y="202" width="109.1" height="14" rx="4" fill="#10b981" class="grow" />
+  <text x="156" y="213" class="val">72.71s (−32.5%)</text>
+
+  <text x="40" y="244" class="lbl">Decision Tree (99.82% → 99.81%)</text>
+  <rect x="40" y="252" width="112.1" height="14" rx="4" fill="#6366f1" class="grow" />
+  <text x="159" y="263" class="val">74.71s</text>
+  <rect x="40" y="270" width="46.2" height="14" rx="4" fill="#10b981" class="grow" />
+  <text x="93" y="281" class="val">30.78s (−58.8%)</text>
+
+  <rect x="440" y="20" width="400" height="280" rx="12" class="panel" />
+  <text x="460" y="50" class="ttl">Feature Dimensionality Funnel</text>
+  <text x="460" y="70" class="lbl" style="fill:#06b6d4;">Compression relative to 78 raw flow features</text>
+
+  <text x="460" y="106" class="lbl">Raw CICIDS2017</text>
+  <rect x="460" y="113" width="240.0" height="18" rx="4" fill="#64748b" class="grow" />
+  <text x="708" y="126" class="val">78 (0.0%)</text>
+
+  <text x="460" y="148" class="lbl">Cleaned (Post Zero-Var + Dup)</text>
+  <rect x="460" y="155" width="193.8" height="18" rx="4" fill="#0ea5e9" class="grow" />
+  <text x="662" y="168" class="val">63 (−19.2%)</text>
+
+  <text x="460" y="190" class="lbl">SHAP-54 (V_min = 5% max)</text>
+  <rect x="460" y="197" width="166.2" height="18" rx="4" fill="#8b5cf6" class="grow" />
+  <text x="634" y="210" class="val">54 (−30.8%)</text>
+
+  <text x="460" y="232" class="lbl">SHAP-43 (V_min = 12% max)</text>
+  <rect x="460" y="239" width="132.3" height="18" rx="4" fill="#6366f1" class="grow" />
+  <text x="600" y="252" class="val">43 (−44.9%)</text>
+
+  <text x="460" y="274" class="lbl">GA-27 (Best Fitness 0.9740)</text>
+  <rect x="460" y="281" width="83.1" height="18" rx="4" fill="#10b981" class="grow" />
+  <text x="551" y="294" class="val">27 (−65.4%)</text>
+</svg>

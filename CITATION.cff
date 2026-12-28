@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this software or benchmark pipeline, please cite it using the metadata below."
+title: "Explainable IoMT Intrusion Detection: SHAP-Based Feature Selection + Genetic Algorithm Optimization"
+version: "1.0.0"
+date-released: "2026-07-30"
+license: "MIT"
+authors:
+  - family-names: "Adhikari"
+    given-names: "Sachin"
+    affiliation: "Delhi Technological University (DTU)"
+keywords:
+  - IoMT
+  - Intrusion Detection System
+  - Explainable AI
+  - SHAP
+  - Genetic Algorithm
+  - CICIDS2017
+references:
+  - type: article
+    title: "An interpretable dimensional reduction technique with an explainable model for detecting attacks in Internet of Medical Things devices"
+    authors:
+      - family-names: "Lipsa"
+        given-names: "Swati"
+      - family-names: "Dash"
+        given-names: "Ranjan Kumar"
+      - family-names: "Ivković"
+        given-names: "Nikola"
+    journal: "Scientific Reports"
+    volume: 15
+    issue: 1
+    year: 2025
+    doi: "10.1038/s41598-025-93404-8"
+  - type: conference-paper
+    title: "Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization"
+    authors:
+      - family-names: "Sharafaldin"
+        given-names: "Iman"
+      - family-names: "Lashkari"
+        given-names: "Arash Habibi"
+      - family-names: "Ghorbani"
+        given-names: "Ali A."
+    year: 2018
+    doi: "10.5220/0006639801080116"
+  - type: conference-paper
+    title: "A Unified Approach to Interpreting Model Predictions"
+    authors:
+      - family-names: "Lundberg"
+        given-names: "Scott M."
+      - family-names: "Lee"
+        given-names: "Su-In"
+    year: 2017
+    doi: "10.48550/arXiv.1705.07874"
