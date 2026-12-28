@@ -5,3 +5,4 @@ cicids2017_raw/
 __pycache__/
 .ipynb_checkpoints/
 install.cmd
+reports/
